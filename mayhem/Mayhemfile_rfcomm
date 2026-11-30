@@ -1,0 +1,9 @@
+project: savantenvs/bluez-alsa
+target: rfcomm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rfcomm/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rfcomm
+    libfuzzer: true
+    timeout: 10

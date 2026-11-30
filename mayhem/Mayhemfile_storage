@@ -1,0 +1,9 @@
+project: savantenvs/bluez-alsa
+target: storage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/storage/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_storage
+    libfuzzer: true
+    timeout: 10

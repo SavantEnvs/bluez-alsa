@@ -1,0 +1,9 @@
+project: savantenvs/bluez-alsa
+target: ble-midi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ble-midi/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ble_midi
+    libfuzzer: true
+    timeout: 5

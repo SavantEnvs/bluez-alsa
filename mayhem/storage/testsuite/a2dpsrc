@@ -1,0 +1,5 @@
+[/org/bluealsa/hci0/dev_01_02_03_04_05_06/a2dpsrc/sink]
+ClientDelays=SBC:140;AAC:-20;
+SoftVolume=true
+Volume=-344;-344;
+Mute=true;true;

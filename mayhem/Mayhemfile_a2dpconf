@@ -1,0 +1,9 @@
+project: savantenvs/bluez-alsa
+target: a2dpconf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/a2dpconf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_a2dpconf
+    libfuzzer: true
+    timeout: 5

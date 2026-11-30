@@ -1,0 +1,2 @@
+AT+BAC=1,2,3AT+BCS=2
++BCS: 2

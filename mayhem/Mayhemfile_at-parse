@@ -1,0 +1,9 @@
+project: savantenvs/bluez-alsa
+target: at-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/at-parse/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_at
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,4 @@
+[/org/bluealsa/hci0/dev_01_02_03_04_05_06/hspag/sink]
+SoftVolume=true
+Volume=-300;
+Mute=false;

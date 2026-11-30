@@ -1,0 +1,10 @@
+[/org/bluealsa/hci0/dev_01_02_03_04_05_06/hfpag/sink]
+ClientDelays=CVSD:10;mSBC:20;
+SoftVolume=false
+Volume=-1200;
+Mute=false;
+
+[/org/bluealsa/hci0/dev_01_02_03_04_05_06/hfpag/source]
+ClientDelays=CVSD:-10;
+Volume=0;
+Mute=true;
